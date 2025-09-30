@@ -124,6 +124,5 @@ void main() {
     expect(historico1.media(aluno3), 7.5);
     expect(historico1.isAprovado(aluno3), isTrue);
 
-
   });
 } 
